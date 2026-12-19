@@ -7,65 +7,65 @@ X-WR-CALNAME:上海未来7天天气(中央气象台)
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
 UID:weather-20261219@nmc-forecast
-DTSTAMP:20261218T235917Z
+DTSTAMP:20261219T040737Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:🌧️ 中雨 3°~7°C
-DESCRIPTION:白天:中雨 北风微风\;夜间:小雨 北风微风\;最高温:7°C\;最低温:3°C\;实况气温:7.3°C\;体感温度:6.7°C\;湿度:92.0%\;气压:暂无数据hPa\;实况风力:东北风微风\;降水量:0.1mm\;更新时间:2026-12-19 07:59（北京时间）\;数据来源:中央气象台(nmc.cn)
+SUMMARY:🌧️ 中雨 3°~8°C
+DESCRIPTION:白天:中雨 北风微风\;夜间:小雨 北风微风\;最高温:8°C\;最低温:3°C\;实况气温:6.6°C\;体感温度:5.8°C\;湿度:89.0%\;气压:暂无数据hPa\;实况风力:西风微风\;降水量:2.3mm\;更新时间:2026-12-19 12:07（北京时间）\;数据来源:中央气象台(nmc.cn)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:weather-20261220@nmc-forecast
-DTSTAMP:20261218T235917Z
+DTSTAMP:20261219T040737Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-SUMMARY:☁️ 阴 1°~7°C
-DESCRIPTION:白天:阴 北风微风\;夜间:多云 西北风微风\;最高温:7°C\;最低温:1°C\;更新时间:2026-12-19 07:59（北京时间）\;数据来源:中央气象台(nmc.cn)
+SUMMARY:☁️ 阴 0°~7°C
+DESCRIPTION:白天:阴 北风微风\;夜间:多云 西北风微风\;最高温:7°C\;最低温:0°C\;更新时间:2026-12-19 12:07（北京时间）\;数据来源:中央气象台(nmc.cn)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:weather-20261221@nmc-forecast
-DTSTAMP:20261218T235917Z
+DTSTAMP:20261219T040737Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:⛅ 多云 2°~7°C
-DESCRIPTION:白天:多云 西北风微风\;夜间:阴 东北风微风\;最高温:7°C\;最低温:2°C\;更新时间:2026-12-19 07:59（北京时间）\;数据来源:中央气象台(nmc.cn)
+DESCRIPTION:白天:多云 西北风微风\;夜间:阴 东北风微风\;最高温:7°C\;最低温:2°C\;更新时间:2026-12-19 12:07（北京时间）\;数据来源:中央气象台(nmc.cn)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:weather-20261222@nmc-forecast
-DTSTAMP:20261218T235917Z
+DTSTAMP:20261219T040737Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-SUMMARY:☁️ 阴 8°~12°C
-DESCRIPTION:白天:阴 东南风微风\;夜间:小雨 东风微风\;最高温:12°C\;最低温:8°C\;更新时间:2026-12-19 07:59（北京时间）\;数据来源:中央气象台(nmc.cn)
+SUMMARY:☁️ 阴 7°~12°C
+DESCRIPTION:白天:阴 东南风微风\;夜间:阴 东风微风\;最高温:12°C\;最低温:7°C\;更新时间:2026-12-19 12:07（北京时间）\;数据来源:中央气象台(nmc.cn)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:weather-20261223@nmc-forecast
-DTSTAMP:20261218T235917Z
+DTSTAMP:20261219T040737Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-SUMMARY:🌦️ 小雨 9°~14°C
-DESCRIPTION:白天:小雨 东风微风\;夜间:小雨 东北风微风\;最高温:14°C\;最低温:9°C\;更新时间:2026-12-19 07:59（北京时间）\;数据来源:中央气象台(nmc.cn)
+SUMMARY:☁️ 阴 8°~12°C
+DESCRIPTION:白天:阴 东风微风\;夜间:多云 东北风微风\;最高温:12°C\;最低温:8°C\;更新时间:2026-12-19 12:07（北京时间）\;数据来源:中央气象台(nmc.cn)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:weather-20261224@nmc-forecast
-DTSTAMP:20261218T235917Z
+DTSTAMP:20261219T040737Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-SUMMARY:☁️ 阴 8°~11°C
-DESCRIPTION:白天:阴 东风微风\;夜间:小雨 北风微风\;最高温:11°C\;最低温:8°C\;更新时间:2026-12-19 07:59（北京时间）\;数据来源:中央气象台(nmc.cn)
+SUMMARY:☁️ 阴 6°~11°C
+DESCRIPTION:白天:阴 东风微风\;夜间:小雨 北风微风\;最高温:11°C\;最低温:6°C\;更新时间:2026-12-19 12:07（北京时间）\;数据来源:中央气象台(nmc.cn)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:weather-20261225@nmc-forecast
-DTSTAMP:20261218T235917Z
+DTSTAMP:20261219T040737Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-SUMMARY:🌦️ 小雨 1°~10°C
-DESCRIPTION:白天:小雨 北风微风\;夜间:晴 北风微风\;最高温:10°C\;最低温:1°C\;更新时间:2026-12-19 07:59（北京时间）\;数据来源:中央气象台(nmc.cn)
+SUMMARY:🌦️ 小雨 1°~9°C
+DESCRIPTION:白天:小雨 北风微风\;夜间:晴 北风微风\;最高温:9°C\;最低温:1°C\;更新时间:2026-12-19 12:07（北京时间）\;数据来源:中央气象台(nmc.cn)
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
